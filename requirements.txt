@@ -1,0 +1,12 @@
+langchain-groq
+langchain-core
+langgraph
+groq
+gTTS
+edge-tts
+pypdf
+python-pptx
+python-dotenv
+rich
+streamlit
+streamlit-mic-recorder
